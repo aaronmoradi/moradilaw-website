@@ -1,0 +1,28 @@
+{%- comment -%} Google reviews: live via Places API when a key is set, otherwise the saved ones. {%- endcomment -%}
+<div class="reviews-col" id="{% if lang == 'es' %}resenas{% else %}reviews{% endif %}">
+  <a class="google-badge" href="{{ site.google_profile_url }}" target="_blank" rel="noopener noreferrer">
+    <span class="google-g">G</span>
+    <span><strong data-live-rating>{{ site.google_rating }}</strong> ★ · <span data-live-count>Google {% if lang == 'es' %}Reseñas{% else %}Reviews{% endif %}</span> · <u>{% if lang == 'es' %}Ver todas{% else %}Read all reviews{% endif %}</u></span>
+  </a>
+
+  <div class="review-list" data-reviews data-lang="{{ lang }}">
+    {%- for r in site.data.reviews %}
+    <div class="review-card">
+      <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+      <p class="review-text">"{{ r.text }}"</p>
+      <div class="review-footer">
+        <div class="review-author">{{ r.author }}</div>
+        <div class="review-source">Google Review</div>
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+
+  <p class="review-disclaimer">
+    {%- if lang == 'es' -%}
+    Las reseñas son de clientes reales en Google. No constituyen una garantía ni una predicción del resultado de su caso.
+    {%- else -%}
+    Testimonials are from actual clients on Google. They do not constitute a guarantee, warranty, or prediction regarding the outcome of your legal matter.
+    {%- endif -%}
+  </p>
+</div>

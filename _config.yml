@@ -1,0 +1,56 @@
+# ─────────────────────────────────────────────────────────────
+#  Moradi Law Group, APC — site settings
+#  GitHub Pages builds this site automatically with Jekyll.
+# ─────────────────────────────────────────────────────────────
+title: "Moradi Law Group, APC"
+url: "https://www.moradilaw.com"
+baseurl: ""
+
+firm:
+  name: "Moradi Law Group, APC"
+  attorney: "Leeora B. Moradi"
+  phone: "(818) 781-1579"
+  phone_tel: "+18187811579"
+  street: "14545 Victory Blvd #403"
+  city: "Van Nuys"
+  region: "CA"
+  zip: "91411"
+  hours: "Mon–Fri: 8:30 AM – 5:00 PM"
+  bar_number: "207066"
+  bar_url: "https://apps.calbar.ca.gov/attorney/Licensee/Detail/207066"
+  bar_admitted: "2000"
+
+# Contact forms are delivered by Formspree
+formspree_url: "https://formspree.io/f/manpwgey"
+
+# Google Business Profile
+google_profile_url: "https://g.page/r/CaQzaKtAhQncEBM"
+google_review_url: "https://g.page/r/CaQzaKtAhQncEBM/review"
+google_rating: "4.6"        # shown until live reviews load
+
+# ── Turn these on by filling them in ─────────────────────────
+# Google Analytics 4 measurement ID, e.g. "G-ABC123XYZ"
+ga4_id: ""
+# Google Maps Platform API key with "Places API (New)" + "Maps JavaScript API"
+# enabled. Restrict it to HTTP referrers *.moradilaw.com/* in Google Cloud.
+# Leave blank to show the saved reviews below instead of live ones.
+google_maps_api_key: ""
+# Optional: the Google Place ID for the firm (faster, more reliable lookup)
+google_place_id: ""
+
+collections:
+  practice:
+    output: true
+    permalink: /:name/
+
+defaults:
+  - scope: { path: "", type: practice }
+    values: { layout: practice, lang: en }
+  - scope: { path: "" }
+    values: { layout: default, lang: en }
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

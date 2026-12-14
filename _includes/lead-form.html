@@ -1,0 +1,58 @@
+{%- comment -%}
+  Lead form. Usage: {% include lead-form.html id="hero" %}
+  Field names are what arrive in the Formspree email.
+{%- endcomment -%}
+{%- assign fid = include.id | default: 'lead' -%}
+{%- assign tf = t.form -%}
+<form id="{{ fid }}Form" class="contact-form lead-form" action="{{ site.formspree_url }}" method="POST"
+      data-thanks="{{ t.thanks_url }}" data-error="{{ tf.error | escape }}" data-sending="{{ tf.sending }}" data-location="{{ fid }}">
+  <input type="hidden" name="_subject" value="{{ tf.subject }}" />
+  <input type="hidden" name="page" value="{{ page.url | absolute_url }}" />
+  <input type="hidden" name="form_location" value="{{ fid }}" />
+  <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp-field" aria-hidden="true" />
+
+  <div class="form-row">
+    <div class="form-group">
+      <label for="{{ fid }}-name">{{ tf.name }}</label>
+      <input type="text" id="{{ fid }}-name" name="name" placeholder="{{ tf.name_ph }}" autocomplete="name" required />
+    </div>
+    <div class="form-group">
+      <label for="{{ fid }}-phone">{{ tf.phone }}</label>
+      <input type="tel" id="{{ fid }}-phone" name="phone" placeholder="(555) 555-5555" autocomplete="tel" inputmode="tel" required />
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div class="form-group">
+      <label for="{{ fid }}-issue">{{ tf.issue }}</label>
+      <select id="{{ fid }}-issue" name="issue" required>
+        <option value="" disabled selected>{{ tf.issue_ph }}</option>
+        {%- for o in tf.issues %}
+        <option>{{ o }}</option>
+        {%- endfor %}
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="{{ fid }}-language">{{ tf.language }}</label>
+      <select id="{{ fid }}-language" name="preferred_language">
+        {%- for o in tf.languages %}
+        <option>{{ o }}</option>
+        {%- endfor %}
+      </select>
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="{{ fid }}-email">{{ tf.email }} <em>({{ tf.optional }})</em></label>
+    <input type="email" id="{{ fid }}-email" name="email" placeholder="{{ tf.email_ph }}" autocomplete="email" />
+  </div>
+
+  <div class="form-group">
+    <label for="{{ fid }}-message">{{ tf.message }} <em>({{ tf.optional }})</em></label>
+    <textarea id="{{ fid }}-message" name="message" rows="3" placeholder="{{ tf.message_ph }}"></textarea>
+  </div>
+
+  <button class="btn-submit" type="submit">{{ tf.submit }}</button>
+  <p class="form-secure">{% include icon.html name="lock" %} {{ tf.secure }}</p>
+  <p class="form-disclaimer">{{ tf.legal }}</p>
+</form>

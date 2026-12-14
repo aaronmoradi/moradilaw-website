@@ -1,0 +1,63 @@
+{%- assign f = site.firm -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LegalService",
+      "@id": "{{ '/' | absolute_url }}#firm",
+      "name": "{{ f.name }}",
+      "url": "{{ '/' | absolute_url }}",
+      "telephone": "{{ f.phone_tel }}",
+      "image": "{{ '/assets/img/og-image.jpg' | absolute_url }}",
+      "logo": "{{ '/assets/img/apple-touch-icon.png' | absolute_url }}",
+      "description": "Workers' compensation law firm in Van Nuys, California, representing injured workers throughout Los Angeles County.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{ f.street }}",
+        "addressLocality": "{{ f.city }}",
+        "addressRegion": "{{ f.region }}",
+        "postalCode": "{{ f.zip }}",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [{
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:30",
+        "closes": "17:00"
+      }],
+      "areaServed": [
+        {"@type": "AdministrativeArea", "name": "Los Angeles County, CA"},
+        {"@type": "City", "name": "Van Nuys"}, {"@type": "City", "name": "Los Angeles"},
+        {"@type": "City", "name": "Glendale"}, {"@type": "City", "name": "Burbank"},
+        {"@type": "City", "name": "Sherman Oaks"}, {"@type": "City", "name": "Encino"},
+        {"@type": "City", "name": "Studio City"}, {"@type": "City", "name": "Reseda"},
+        {"@type": "City", "name": "Chatsworth"}, {"@type": "City", "name": "Hollywood"}
+      ],
+      "knowsLanguage": ["en", "es", "fa", "hy"],
+      "knowsAbout": ["Workers' compensation", "Denied workers' compensation claims", "Permanent disability", "Personal injury", "Subsequent Injuries Benefits Trust Fund"],
+      "sameAs": ["{{ site.google_profile_url }}"],
+      "founder": {"@id": "{{ '/' | absolute_url }}#attorney"}
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ '/' | absolute_url }}#attorney",
+      "name": "{{ f.attorney }}",
+      "jobTitle": "Founder & Managing Attorney",
+      "worksFor": {"@id": "{{ '/' | absolute_url }}#firm"},
+      "url": "{{ '/#attorney' | absolute_url }}",
+      "image": "{{ '/assets/img/leeora-moradi-600.png' | absolute_url }}",
+      "sameAs": ["{{ f.bar_url }}"]
+    }
+    {%- if page.breadcrumb %},
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "{{ '/' | absolute_url }}"},
+        {"@type": "ListItem", "position": 2, "name": "{{ page.breadcrumb }}", "item": "{{ page.url | absolute_url }}"}
+      ]
+    }
+    {%- endif %}
+  ]
+}
+</script>

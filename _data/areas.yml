@@ -1,0 +1,31 @@
+# Cities shown on the home page, footer, and /areas-we-serve/ page.
+- slug: van-nuys
+  name: Van Nuys
+  blurb: "Our office is at 14545 Victory Blvd in Van Nuys, so clients here can meet with us in person. Many San Fernando Valley workers' compensation cases are heard at the WCAB's Van Nuys district office, a short drive away."
+- slug: los-angeles
+  name: Los Angeles
+  blurb: "We represent injured workers from across the City of Los Angeles — warehouse, restaurant, healthcare, construction, and office employees alike. Free phone consultations mean you don't need to drive to the Valley to get started."
+- slug: glendale
+  name: Glendale
+  blurb: "Glendale workers can speak with us in English, Spanish, Farsi, or Armenian. We help with new injuries, denied claims, and disputes over medical treatment and permanent disability."
+- slug: burbank
+  name: Burbank
+  blurb: "From studio and production crews to retail and airport employees, Burbank workers hurt on the job can get a free case review and representation with no attorney fee unless they win."
+- slug: hollywood
+  name: Hollywood
+  blurb: "Entertainment, hospitality, and service workers in Hollywood face real injury risks. We help you report the injury correctly, get treatment authorized, and push back when the insurance company says no."
+- slug: sherman-oaks
+  name: Sherman Oaks
+  blurb: "Just minutes from our Van Nuys office, Sherman Oaks clients get the personal attention of a local firm with deep roots in the Valley."
+- slug: encino
+  name: Encino
+  blurb: "Encino employees injured at work — including repetitive stress and cumulative trauma injuries from office and medical jobs — can count on us to fight for the full benefits California law provides."
+- slug: studio-city
+  name: Studio City
+  blurb: "Studio City workers can meet with us in person in nearby Van Nuys or start by phone. We explain the process in plain language and handle the paperwork and the insurance company for you."
+- slug: reseda
+  name: Reseda
+  blurb: "Reseda families rely on every paycheck. If an injury keeps you off work, we work to make sure temporary disability payments arrive on time and that your medical care isn't delayed."
+- slug: chatsworth
+  name: Chatsworth
+  blurb: "Manufacturing, logistics, and trade workers in Chatsworth trust us with workplace accident and equipment injury claims across the northwest San Fernando Valley."

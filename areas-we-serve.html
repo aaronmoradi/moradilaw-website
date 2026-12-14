@@ -1,0 +1,58 @@
+---
+title: "Areas We Serve | Workers' Comp Lawyer for the San Fernando Valley & Los Angeles"
+description: "Moradi Law Group represents injured workers in Van Nuys, Los Angeles, Glendale, Burbank, Hollywood, Sherman Oaks, Encino, Studio City, Reseda, Chatsworth and across LA County."
+breadcrumb: "Areas We Serve"
+permalink: /areas-we-serve/
+---
+{%- assign t = site.data.i18n.en -%}
+<section class="page-hero">
+  <div class="section-inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> Areas We Serve</nav>
+    <p class="section-tag">Van Nuys Office · Serving All of LA County</p>
+    <h1>Workers' Compensation Attorney for the San Fernando Valley and Los Angeles</h1>
+    <p class="page-hero-lead">From our office on Victory Boulevard in Van Nuys, we represent injured workers throughout
+      Los Angeles County. Consultations are free, and you can start by phone.</p>
+    <div class="hero-btns">
+      <a href="tel:{{ site.firm.phone_tel }}" class="btn-champagne-solid">{% include icon.html name="phone" %} Call {{ site.firm.phone }}</a>
+      <a href="#free-review" class="btn-ghost-light">Free Case Review</a>
+    </div>
+  </div>
+</section>
+
+<section class="section page-body">
+  <div class="section-inner page-grid">
+    <article class="prose">
+      <h2>Communities we serve</h2>
+      <p>Wherever you work in Los Angeles County, the same California workers' compensation laws protect you.
+        Here are some of the communities where our clients live and work.</p>
+
+      <div class="area-grid">
+        {%- for c in site.data.areas %}
+        <div class="area-card" id="{{ c.slug }}">
+          <h2>{% include icon.html name="pin" %} {{ c.name }}</h2>
+          <p>{{ c.blurb }}</p>
+        </div>
+        {%- endfor %}
+      </div>
+
+      <h2>Don't see your city?</h2>
+      <p>We also help workers throughout Los Angeles County and beyond. Call
+        <a href="tel:{{ site.firm.phone_tel }}">{{ site.firm.phone }}</a> to find out whether we can help with your case.</p>
+
+      <div class="office-box">
+        <strong>{% include icon.html name="pin" %} Our Office</strong>
+        {{ site.firm.street }}, {{ site.firm.city }}, {{ site.firm.region }} {{ site.firm.zip }}<br />
+        <a href="https://www.google.com/maps/search/?api=1&query=Moradi+Law+Group+14545+Victory+Blvd+403+Van+Nuys+CA+91411" target="_blank" rel="noopener noreferrer">Get directions</a>
+        <small>{{ site.firm.hours }} · Consultations available by appointment</small>
+      </div>
+    </article>
+
+    <aside class="page-aside">
+      <div class="hero-panel aside-panel" id="free-review">
+        <div class="hero-panel-title">{{ t.form.title }}</div>
+        <div class="hero-panel-sub">{{ t.form.sub }}</div>
+        {% include lead-form.html id="aside" %}
+      </div>
+    </aside>
+  </div>
+</section>

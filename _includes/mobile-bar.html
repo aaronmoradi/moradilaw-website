@@ -1,0 +1,8 @@
+<!-- Desktop floating call button -->
+<a href="tel:{{ site.firm.phone_tel }}" class="floating-cta">{% include icon.html name="phone" %} {{ t.call }} {{ site.firm.phone }}</a>
+
+<!-- Mobile bottom action bar -->
+<div class="mobile-bar" role="navigation" aria-label="Quick contact">
+  <a href="tel:{{ site.firm.phone_tel }}" class="mobile-bar-call">{% include icon.html name="phone" %} {{ t.call_now }}</a>
+  <a href="#free-review" class="mobile-bar-review">{{ t.free_review }}</a>
+</div>

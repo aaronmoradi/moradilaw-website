@@ -1,0 +1,51 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n.en -%}
+<section class="page-hero">
+  <div class="section-inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/workers-compensation/">Practice Areas</a> <span>/</span> {{ page.short_title }}</nav>
+    <p class="section-tag">{{ page.eyebrow | default: "Moradi Law Group · Van Nuys, CA" }}</p>
+    <h1>{{ page.h1 }}</h1>
+    <p class="page-hero-lead">{{ page.lead }}</p>
+    <div class="hero-btns">
+      <a href="tel:{{ site.firm.phone_tel }}" class="btn-champagne-solid">{% include icon.html name="phone" %} Call {{ site.firm.phone }}</a>
+      <a href="#free-review" class="btn-ghost-light">Free Case Review</a>
+    </div>
+  </div>
+</section>
+
+<section class="section page-body">
+  <div class="section-inner page-grid">
+    <article class="prose">
+      {{ content }}
+
+      <div class="prose-cta">
+        <h2>Talk to Attorney Moradi — Free</h2>
+        <p>Every case is different. The fastest way to know where you stand is a free, confidential conversation.
+          There is no attorney fee unless you win.</p>
+        <a href="tel:{{ site.firm.phone_tel }}" class="btn-primary">{% include icon.html name="phone" %} {{ site.firm.phone }}</a>
+      </div>
+
+      <p class="prose-disclaimer">This page provides general information about California law and is not legal advice.
+        Deadlines and benefits depend on the facts of your case. Prior results do not guarantee a similar outcome.</p>
+    </article>
+
+    <aside class="page-aside">
+      <div class="hero-panel aside-panel" id="free-review">
+        <div class="hero-panel-title">{{ t.form.title }}</div>
+        <div class="hero-panel-sub">{{ t.form.sub }}</div>
+        {% include lead-form.html id="aside" %}
+      </div>
+      <div class="aside-related">
+        <h3>Other Practice Areas</h3>
+        <ul>
+          {%- assign practice = site.practice | sort: 'order' %}
+          {%- for p in practice %}{% if p.url != page.url %}
+          <li><a href="{{ p.url }}">{% include icon.html name=p.icon %} {{ p.short_title }}</a></li>
+          {%- endif %}{% endfor %}
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>

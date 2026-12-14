@@ -1,0 +1,53 @@
+<footer>
+  <div class="footer-top">
+    <a href="{{ t.home_url }}">Moradi Law Group, APC</a>
+  </div>
+  <div class="footer-main">
+    <div class="footer-brand">
+      <div class="f-logo-name">Moradi Law Group, APC</div>
+      <span class="f-logo-tag">Leeora B. Moradi · {% if lang == 'es' %}Compensación de Trabajadores{% else %}Workers' Compensation{% endif %}</span>
+      <p class="f-desc">{{ t.footer.desc }}</p>
+      <div class="f-contact-item">{% include icon.html name="phone" class="f-icon" %}<a href="tel:{{ site.firm.phone_tel }}">{{ site.firm.phone }}</a></div>
+      <div class="f-contact-item">{% include icon.html name="pin" class="f-icon" %}<a href="https://www.google.com/maps/search/?api=1&query=Moradi+Law+Group+14545+Victory+Blvd+403+Van+Nuys+CA+91411" target="_blank" rel="noopener noreferrer">{{ site.firm.street }}, {{ site.firm.city }}, {{ site.firm.region }} {{ site.firm.zip }}</a></div>
+      <div class="f-contact-item">{% include icon.html name="clock" class="f-icon" %}<span>{% if lang == 'es' %}Lun–Vie: 8:30 AM – 5:00 PM{% else %}{{ site.firm.hours }}{% endif %}</span></div>
+      <div class="f-contact-item">{% include icon.html name="award" class="f-icon" %}<a href="{{ site.firm.bar_url }}" target="_blank" rel="noopener noreferrer">{{ t.footer.bar }}</a></div>
+    </div>
+
+    <div class="footer-col">
+      <h4>{{ t.footer.practice_title }}</h4>
+      <ul>
+        {%- assign practice = site.practice | sort: 'order' %}
+        {%- for p in practice %}
+        <li><a href="{{ p.url }}">{% if lang == 'es' %}{{ p.es_label | default: p.short_title }}{% else %}{{ p.short_title }}{% endif %}</a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>{{ t.footer.firm_title }}</h4>
+      <ul>
+        {%- for l in t.footer.firm_links %}
+        {%- if l.url == 'REVIEW' %}
+        <li><a href="{{ site.google_review_url }}" target="_blank" rel="noopener noreferrer">{{ l.label }}</a></li>
+        {%- else %}
+        <li><a href="{{ l.url }}">{{ l.label }}</a></li>
+        {%- endif %}
+        {%- endfor %}
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>{{ t.footer.areas_title }}</h4>
+      <ul>
+        {%- for c in site.data.areas %}
+        <li><a href="/areas-we-serve/#{{ c.slug }}">{{ c.name }}</a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p class="footer-disclaimer">{{ t.footer.disclaimer }}</p>
+    <p class="footer-copy">© {{ site.time | date: '%Y' }} Moradi Law Group, APC · Leeora B. Moradi, Attorney at Law · Van Nuys, CA · {{ t.footer.rights }}</p>
+  </div>
+</footer>

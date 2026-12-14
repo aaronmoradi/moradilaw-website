@@ -1,0 +1,147 @@
+# Interface text shared by every page, in English (en) and Spanish (es).
+en:
+  html_lang: en
+  home_url: /
+  thanks_url: /thank-you/
+  utility_text: "Serving Los Angeles in English · Español · فارسی · Հայերեն"
+  translate_label: "Language:"
+  announcement: "<strong>Workers' Compensation Law</strong> · No Attorney Fee Unless You Win · Free Consultations"
+  logo_tag: "Leeora B. Moradi, Attorney at Law"
+  free_consult: "Free Consultation"
+  get_help: "Get Help Now"
+  write_review: "Write a Review!"
+  free_review: "Free Case Review"
+  call: "Call"
+  call_now: "Call Now"
+  menu: "Menu"
+  close: "Close menu"
+  nav:
+    - label: "Practice Areas"
+      url: "/workers-compensation/"
+      children: true
+    - label: "Attorney"
+      url: "/#attorney"
+    - label: "Reviews"
+      url: "/#reviews"
+    - label: "Locations"
+      url: "/areas-we-serve/"
+    - label: "Contact"
+      url: "/#contact"
+  form:
+    title: "Get Your Free Case Review"
+    sub: "We aim to respond within 1 business hour · No obligation"
+    name: "Full Name"
+    name_ph: "Your full name"
+    phone: "Phone Number"
+    issue: "What happened?"
+    issue_ph: "Choose one…"
+    issues:
+      - "I was injured at work"
+      - "My claim was denied or delayed"
+      - "My medical treatment was denied"
+      - "I was fired or punished after an injury"
+      - "Permanent disability / settlement question"
+      - "Car accident or other injury"
+      - "I'm an employer without insurance"
+      - "Something else"
+    language: "Preferred Language"
+    languages: ["English", "Español", "فارسی (Farsi)", "Հայերեն (Armenian)"]
+    email: "Email"
+    optional: "optional"
+    email_ph: "you@email.com"
+    message: "Anything else we should know?"
+    message_ph: "Briefly describe your injury or situation"
+    submit: "Get My Free Case Review"
+    sending: "Sending…"
+    secure: "100% confidential · No obligation · No attorney fee unless you win"
+    legal: "Submitting this form does not create an attorney-client relationship."
+    error: "Sorry, your request didn't go through. Please call us at (818) 781-1579 or try again."
+    subject: "New case review request — moradilaw.com"
+  footer:
+    desc: "Moradi Law Group, APC is a workers' compensation law firm in Van Nuys serving all of Los Angeles County. Attorney Leeora B. Moradi helps injured workers recover the medical, wage, and disability benefits they are owed under California law."
+    practice_title: "Practice Areas"
+    firm_title: "Firm"
+    areas_title: "Service Areas"
+    firm_links:
+      - { label: "Attorney Moradi", url: "/#attorney" }
+      - { label: "Client Reviews", url: "/#reviews" }
+      - { label: "Why Choose Us", url: "/#why-us" }
+      - { label: "Areas We Serve", url: "/areas-we-serve/" }
+      - { label: "Contact", url: "/#contact" }
+      - { label: "Write a Review", url: "REVIEW" }
+    disclaimer: "This website is for informational purposes only and does not constitute legal advice. Visiting this site or contacting Moradi Law Group, APC does not create an attorney-client relationship. This site constitutes attorney advertising under the California Rules of Professional Conduct. Prior results do not guarantee a similar outcome. Attorney fees in workers' compensation cases are set and approved by the Workers' Compensation Appeals Board. Moradi Law Group, APC is licensed to practice law in California."
+    rights: "All Rights Reserved."
+    bar: "State Bar of California #207066"
+
+es:
+  html_lang: es
+  home_url: /es/
+  thanks_url: /es/gracias/
+  utility_text: "Atendemos en English · Español · فارسی · Հայերեն"
+  translate_label: "Idioma:"
+  announcement: "<strong>Compensación de Trabajadores</strong> · Sin honorarios de abogado a menos que usted gane · Consulta gratis"
+  logo_tag: "Leeora B. Moradi, Abogada"
+  free_consult: "Consulta Gratis"
+  get_help: "Obtenga Ayuda"
+  write_review: "¡Escriba una reseña!"
+  free_review: "Revisión Gratis"
+  call: "Llame"
+  call_now: "Llame Ahora"
+  menu: "Menú"
+  close: "Cerrar menú"
+  nav:
+    - label: "Áreas de Práctica"
+      url: "/es/#areas"
+    - label: "Abogada"
+      url: "/es/#abogada"
+    - label: "Reseñas"
+      url: "/es/#resenas"
+    - label: "Zonas"
+      url: "/es/#zonas"
+    - label: "Contacto"
+      url: "/es/#contacto"
+  form:
+    title: "Revisión Gratuita de su Caso"
+    sub: "Intentamos responder en 1 hora hábil · Sin compromiso"
+    name: "Nombre completo"
+    name_ph: "Su nombre completo"
+    phone: "Teléfono"
+    issue: "¿Qué pasó?"
+    issue_ph: "Elija una opción…"
+    issues:
+      - "Me lastimé en el trabajo"
+      - "Negaron o retrasaron mi reclamo"
+      - "Negaron mi tratamiento médico"
+      - "Me despidieron o castigaron por lesionarme"
+      - "Incapacidad permanente / acuerdo"
+      - "Accidente de auto u otra lesión"
+      - "Soy empleador sin seguro"
+      - "Otra cosa"
+    language: "Idioma preferido"
+    languages: ["Español", "English", "فارسی (Farsi)", "Հայերեն (Armenio)"]
+    email: "Correo electrónico"
+    optional: "opcional"
+    email_ph: "usted@correo.com"
+    message: "¿Algo más que debamos saber?"
+    message_ph: "Describa brevemente su lesión o situación"
+    submit: "Quiero mi revisión gratis"
+    sending: "Enviando…"
+    secure: "100% confidencial · Sin compromiso · Sin honorarios de abogado a menos que usted gane"
+    legal: "Enviar este formulario no crea una relación abogado-cliente."
+    error: "Lo sentimos, su solicitud no se envió. Llámenos al (818) 781-1579 o inténtelo de nuevo."
+    subject: "Nueva solicitud (ESPAÑOL) — moradilaw.com"
+  footer:
+    desc: "Moradi Law Group, APC es un bufete de compensación de trabajadores en Van Nuys que atiende a todo el Condado de Los Ángeles. La abogada Leeora B. Moradi ayuda a trabajadores lesionados a recibir los beneficios médicos, de salario y de incapacidad que les corresponden bajo la ley de California."
+    practice_title: "Áreas de Práctica"
+    firm_title: "El Bufete"
+    areas_title: "Zonas que Atendemos"
+    firm_links:
+      - { label: "La Abogada Moradi", url: "/es/#abogada" }
+      - { label: "Reseñas", url: "/es/#resenas" }
+      - { label: "Por qué elegirnos", url: "/es/#por-que" }
+      - { label: "Contacto", url: "/es/#contacto" }
+      - { label: "English website", url: "/" }
+      - { label: "Escriba una reseña", url: "REVIEW" }
+    disclaimer: "Este sitio web es solo para fines informativos y no constituye asesoría legal. Visitar este sitio o comunicarse con Moradi Law Group, APC no crea una relación abogado-cliente. Este sitio constituye publicidad de abogados según las Reglas de Conducta Profesional de California. Los resultados anteriores no garantizan un resultado similar. Los honorarios de abogado en casos de compensación de trabajadores son fijados y aprobados por la Junta de Apelaciones de Compensación de Trabajadores (WCAB). Moradi Law Group, APC está autorizado para ejercer la abogacía en California."
+    rights: "Todos los derechos reservados."
+    bar: "Colegio de Abogados de California #207066"

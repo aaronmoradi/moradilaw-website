@@ -1,0 +1,100 @@
+{%- assign en_url = page.alt_en | default: '/' -%}
+{%- assign es_url = page.alt_es | default: '/es/' -%}
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ─── UTILITY BAR (desktop) ─── -->
+<div class="translate-bar">
+  <span class="translate-bar-left">{% include icon.html name="globe" %} {{ t.utility_text }}</span>
+  <div class="translate-bar-right">
+    <span class="lang-label">{{ t.translate_label }}</span>
+    <div class="lang-btns">
+      <a class="lang-btn{% if lang == 'en' %} active{% endif %}" href="{{ en_url }}" data-lang="en" hreflang="en">English</a>
+      <a class="lang-btn{% if lang == 'es' %} active{% endif %}" href="{{ es_url }}" data-lang="es" hreflang="es">Español</a>
+      <!--<button type="button" class="lang-btn" data-lang="fa">فارسی</button>-->
+      <button type="button" class="lang-btn" data-lang="hy">Հայերեն</button>
+    </div>
+    <div id="google_translate_element"></div>
+  </div>
+</div>
+
+<!-- ─── ANNOUNCEMENT BAR (desktop) ─── -->
+<div class="announcement-bar">
+  {{ t.announcement }} · <a href="tel:{{ site.firm.phone_tel }}">{{ site.firm.phone }}</a>
+</div>
+
+<!-- ─── HEADER ─── -->
+<header id="header">
+  <div class="header-inner">
+    <a href="{{ t.home_url }}" class="logo-wrap">
+      <span class="logo-name">Moradi Law Group, APC</span>
+      <span class="logo-tag">{{ t.logo_tag }}</span>
+    </a>
+
+    <nav aria-label="Main">
+      <ul>
+        {%- for item in t.nav %}
+        <li>
+          <a href="{{ item.url }}">{{ item.label }}{% if item.children %} ▾{% endif %}</a>
+          {%- if item.children %}
+          <ul class="dropdown">
+            {%- assign practice = site.practice | sort: 'order' %}
+            {%- for p in practice %}
+            <li><a href="{{ p.url }}">{{ p.nav_label | default: p.short_title }}</a></li>
+            {%- endfor %}
+          </ul>
+          {%- endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+    </nav>
+
+    <div class="header-cta">
+      <div class="header-phone">
+        <a href="tel:{{ site.firm.phone_tel }}">{{ site.firm.phone }}</a>
+        <span>{{ t.free_consult }}</span>
+      </div>
+      <a href="#free-review" class="btn-cta-sm">{{ t.get_help }}</a>
+      <a href="{{ site.google_review_url }}" target="_blank" rel="noopener noreferrer" class="btn-cta-google">{{ t.write_review }}</a>
+    </div>
+
+    <div class="header-mobile">
+      {%- if lang == 'es' %}
+      <a class="mobile-lang" href="{{ en_url }}" data-lang="en" hreflang="en">EN</a>
+      {%- else %}
+      <a class="mobile-lang" href="{{ es_url }}" data-lang="es" hreflang="es">ES</a>
+      {%- endif %}
+      <button type="button" class="hamburger" aria-label="{{ t.menu }}" aria-controls="mobileMenu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ─── MOBILE MENU ─── -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mobile-menu-top">
+    <div class="logo-wrap">
+      <span class="logo-name">Moradi Law Group</span>
+      <span class="logo-tag">APC · moradilaw.com</span>
+    </div>
+    <button type="button" class="mobile-close" aria-label="{{ t.close }}">&times;</button>
+  </div>
+  {%- for item in t.nav %}
+  <a href="{{ item.url }}">{{ item.label }}</a>
+  {%- if item.children %}
+  <div class="mobile-sub">
+    {%- assign practice = site.practice | sort: 'order' %}
+    {%- for p in practice %}
+    <a href="{{ p.url }}">{{ p.nav_label | default: p.short_title }}</a>
+    {%- endfor %}
+  </div>
+  {%- endif %}
+  {%- endfor %}
+  <div class="mobile-langs">
+    <a class="lang-btn{% if lang == 'en' %} active{% endif %}" href="{{ en_url }}" data-lang="en">English</a>
+    <a class="lang-btn{% if lang == 'es' %} active{% endif %}" href="{{ es_url }}" data-lang="es">Español</a>
+    <button type="button" class="lang-btn" data-lang="hy">Հայերեն</button>
+  </div>
+  <a href="tel:{{ site.firm.phone_tel }}" class="mobile-phone-btn">{% include icon.html name="phone" %} {{ t.call }} {{ site.firm.phone }}</a>
+  <a href="#free-review" class="mobile-consult-btn">{{ t.free_review }}</a>
+</div>
